@@ -12,6 +12,10 @@
   (function () {
     var p = new URLSearchParams(location.search);
     p.set('q', 'menopausia');
+    // 23/12/2026 (Alden): el test queda solo para quien llega por el QR del libro (sin UTM o qrcode).
+    // Cualquier otro origen (ej.: post fijado de Facebook) va a la página de venta, con sus UTM.
+    var libro = !p.has('utm_source') || p.get('utm_medium') === 'qrcode';
+    if (!libro) { location.replace('/test-insomnio/metodo/?' + p.toString()); return; }
     if (!p.has('utm_source')) p.set('utm_source', 'libro');
     if (!p.has('utm_medium')) p.set('utm_medium', 'qrcode');
     location.replace('/test-diabetes/?' + p.toString());

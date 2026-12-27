@@ -5,8 +5,10 @@
    de saude. Depende de js/medicao-config.js (window.MEDICAO). */
 (function () {
   var c = window.MEDICAO;
-  if (!c || !c.url || !c.anon || !c.quizId || window.fbq) return;
-  fetch(c.url + '/rest/v1/quiz_templates?select=rastreio:schema->rastreio&id=eq.' + c.quizId, {
+  // O pixel e so de Vivir con Salud: a vitrine diz de qual pagina le o ID.
+  var pagina = (window.VITRINE && window.VITRINE.pixelQuizId) || (c && c.quizId);
+  if (!c || !c.url || !c.anon || !pagina || window.fbq) return;
+  fetch(c.url + '/rest/v1/quiz_templates?select=rastreio:schema->rastreio&id=eq.' + pagina, {
     headers: { apikey: c.anon, Authorization: 'Bearer ' + c.anon }
   }).then(function (r) { return r.ok ? r.json() : []; }).then(function (l) {
     var id = l && l[0] && l[0].rastreio && l[0].rastreio.meta_pixel;

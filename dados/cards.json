@@ -115,7 +115,7 @@
       "lado_da_foto": "esquerda",
       "foto": "img/card/fin-diabetes.jpg",
       "cor": "#0d2138",
-      "link": "https://aldenquesada.org/diabetes/",
+      "link": "https://aldenquesada.org/diabetes/?utm_medium=bio&utm_campaign=link-bio",
       "fotos": [
         "img/card/fin-diabetes.jpg",
         "img/card/fin-diabetes-2.jpg",
@@ -165,7 +165,7 @@
       "foto": "img/card/insomnio.jpg",
       "cor": "#0d1733",
       "acento": "#9ab6e8",
-      "link": "https://aldenquesada.org/insomnio/",
+      "link": "https://aldenquesada.org/insomnio/?utm_medium=bio&utm_campaign=link-bio",
       "nova_aba": false,
       "beneficios": [
         "Vuelve a dormir toda la noche."
@@ -182,7 +182,7 @@
       "foto": "img/card/menopausia.jpg",
       "cor": "#3a1119",
       "acento": "#f3a6ad",
-      "link": "https://aldenquesada.org/menopausia/",
+      "link": "https://aldenquesada.org/menopausia/?utm_medium=bio&utm_campaign=link-bio",
       "fotos": [
         "img/card/menopausia.jpg",
         "img/card/menopausia-2.jpg"
@@ -205,7 +205,7 @@
       "foto": "img/card/adulto-mayor.jpg",
       "cor": "#2b2112",
       "acento": "#e9ce76",
-      "link": "https://aldenquesada.org/adulto-mayor/",
+      "link": "https://aldenquesada.org/adulto-mayor/?utm_medium=bio&utm_campaign=link-bio",
       "fotos": [
         "img/card/adulto-mayor.jpg",
         "img/card/adulto-mayor-2.jpg"

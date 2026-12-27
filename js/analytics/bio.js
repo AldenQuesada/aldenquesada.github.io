@@ -73,7 +73,7 @@
       if(!a || a.getAttribute('aria-disabled')==='true' || !/^https?:/.test(a.href))return;
       interact();
       var id=a.dataset.id || null, destination=null, route=null;
-      try { destination=new URL(a.href);if(destination.origin===location.origin && id==='insomnio')route=cfg.journeyRoutes[destination.pathname] || null; } catch (_) {}
+      try { destination=new URL(a.href);if(id==='insomnio')route=cfg.journeyRoutes[destination.origin===location.origin?destination.pathname:destination.origin+destination.pathname] || null; } catch (_) {}
       var eventId=core.emit('link_click',{card:id,slide:slide(a),detail:{transitioning:!!a.querySelector('.card__img .saindo'),journey:route}});
       if(route){destination.searchParams.set('aq_bio',eventId);destination.searchParams.delete('aq_flow');destination.searchParams.set('aq_i',internal?'1':'0');a.href=destination.href;}
       flush();

@@ -115,7 +115,7 @@
       "lado_da_foto": "esquerda",
       "foto": "img/card/fin-diabetes.jpg",
       "cor": "#0d2138",
-      "link": "https://aldenquesada.github.io/test-diabetes/",
+      "link": "https://aldenquesada.org/diabetes/",
       "fotos": [
         "img/card/fin-diabetes.jpg",
         "img/card/fin-diabetes-2.jpg",
@@ -127,7 +127,8 @@
         "Sé libre de los medicamentos.",
         "Sé libre de las complicaciones."
       ],
-      "chamada": "Leer más"
+      "chamada": "Leer más",
+      "nova_aba": false
     },
     {
       "id": "mujer-delgada",
@@ -164,7 +165,7 @@
       "foto": "img/card/insomnio.jpg",
       "cor": "#0d1733",
       "acento": "#9ab6e8",
-      "link": "https://aldenquesada.github.io/test-insomnio/",
+      "link": "https://aldenquesada.org/insomnio/",
       "nova_aba": false,
       "beneficios": [
         "Vuelve a dormir toda la noche."
@@ -172,8 +173,54 @@
       "chamada": "Leer más"
     },
     {
-      "id": "contacto",
+      "id": "menopausia",
       "ordem": 8,
+      "titulo": "Venciendo la Menopausia en 21 días",
+      "sobretitulo": "De forma natural",
+      "descricao": "Ten menos sofocos durante el día y [[vuelve a dormir la noche completa.]]",
+      "lado_da_foto": "direita",
+      "foto": "img/card/menopausia.jpg",
+      "cor": "#3a1119",
+      "acento": "#f3a6ad",
+      "link": "https://aldenquesada.org/menopausia/",
+      "fotos": [
+        "img/card/menopausia.jpg",
+        "img/card/menopausia-2.jpg"
+      ],
+      "beneficios": [
+        "Ten menos sofocos durante el día.",
+        "Vuelve a dormir la noche completa."
+      ],
+      "ativo": true,
+      "nova_aba": false,
+      "chamada": "Leer más"
+    },
+    {
+      "id": "adulto-mayor",
+      "ordem": 9,
+      "titulo": "Adulto Mayor, Fuerte y Saludable",
+      "sobretitulo": "En casa, en familia y sin gimnasio",
+      "descricao": "Recupera tu [[fuerza, equilibrio y memoria]] en 12 semanas, de forma natural.",
+      "lado_da_foto": "esquerda",
+      "foto": "img/card/adulto-mayor.jpg",
+      "cor": "#2b2112",
+      "acento": "#e9ce76",
+      "link": "https://aldenquesada.org/adulto-mayor/",
+      "fotos": [
+        "img/card/adulto-mayor.jpg",
+        "img/card/adulto-mayor-2.jpg"
+      ],
+      "beneficios": [
+        "Recupera tu fuerza y vive con más energía.",
+        "Fortalece tu memoria."
+      ],
+      "ativo": true,
+      "nova_aba": false,
+      "chamada": "Leer más"
+    },
+    {
+      "id": "contacto",
+      "ordem": 10,
       "ativo": true,
       "titulo": "Habla con mi equipo",
       "sobretitulo": "WhatsApp",
@@ -186,7 +233,7 @@
     },
     {
       "id": "canal-youtube",
-      "ordem": 9,
+      "ordem": 11,
       "ativo": true,
       "estilo": "canal",
       "selo": "Canal",

@@ -99,3 +99,20 @@ COR4 = "#0d1733"          # azul noite, puxado da capa
 
 print("Venciendo el Insomnio en 7 dias:")
 encaixar(f"{ORIG4}/capa.png", f"{DEST}/card/insomnio.jpg", COR4, 0.94)
+
+
+LIVROS = os.path.expanduser("~/Downloads/LIVROS")
+ORIG5 = f"{LIVROS}/VENCIENDO LA MENOPAUSIA/CAKTO/MOCKUPS/ESPANOL"
+COR5 = "#3a1119"          # vinho, puxado do vermelho da capa
+
+print("Venciendo la Menopausia en 21 dias:")
+encaixar(f"{ORIG5}/libro-menopausia-png-transparente.png", f"{DEST}/card/menopausia.jpg", COR5, 0.92)
+encaixar(f"{ORIG5}/libro-tablet-celular-png-transparente.png", f"{DEST}/card/menopausia-2.jpg", COR5, 0.86)
+
+
+ORIG6 = f"{LIVROS}/ADULTO MAYOR/1. ESPANOL/MOCKUPS"
+COR6 = "#2b2112"          # bronze escuro, puxado do titulo da capa
+
+print("Adulto Mayor, Fuerte y Saludable:")
+encaixar(f"{ORIG6}/Mockup premium de livro de saúde.png", f"{DEST}/card/adulto-mayor.jpg", COR6, 0.92)
+encaixar(f"{ORIG6}/Gemini_Generated_Image_ef8522ee4b5260a9.png", f"{DEST}/card/adulto-mayor-2.jpg", COR6, 0.80)

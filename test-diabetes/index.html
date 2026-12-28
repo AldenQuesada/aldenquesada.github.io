@@ -404,6 +404,11 @@ button.brilho::after{content:""; position:absolute; top:0; bottom:0; left:-60%;
   function comOrigem(destino){
     try {
       var d = new URL(destino);
+      // La página de venta propia recibe la misma UTM con la que la persona llegó al test y la manda a la Cakto.
+      if (d.hostname === 'aldenquesada.org') {
+        ['source','medium','campaign','content','term'].forEach(function(k){ if (utm[k] && !d.searchParams.has('utm_' + k)) d.searchParams.set('utm_' + k, utm[k]); });
+        return d.toString();
+      }
       if (!/(^|\.)hotmart\.com$/.test(d.hostname)) return destino;
       var limpa = function(v){ return String(v || '').replace(/[^a-zA-Z0-9._-]/g, '').slice(0, 40); };
       // src = qual produto (o slug do quiz); sck = de onde veio.

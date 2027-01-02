@@ -77,7 +77,7 @@ function pintarRegreso(G, uno) {
   const T = D.regreso, dia = diaDelPrograma(uno.fecha, new Date()), toca = dia >= 21, R = resumen(D, uno), n = nombreCorto(G.nombre);
   const repetir = `<button class="boton${toca ? '' : ' linea'}" id="otra" type="button">${esc(toca ? T.boton_dia21 : T.boton_repetir)}</button>`;
   const ver = `<button class="boton${toca ? ' linea' : ''}" id="ver" type="button">${esc(T.boton_ver)}</button>`;
-  app.innerHTML = `<section class="portada"><div class="cima"><img class="rosa" src="img/rosa_abierta.webp" alt="" width="860" height="693">${mariposa('uno')}${mariposa('dos')}${mariposa('tres')}</div>
+  app.innerHTML = `<section class="portada vuelve"><div class="cima"><img class="rosa" src="img/rosa_abierta.webp" alt="" width="860" height="693">${mariposa('uno')}${mariposa('dos')}${mariposa('tres')}</div>
     <h1>${con(pon(T.titulo, n))}</h1><p>${esc(T.texto)} ${esc(toca ? T.listo : dia > 1 ? pon(T.antes, dia) : T.hoy)}</p>
     <div class="casillas"><div><span>${esc(D.senales.nombre)}</span><b>${R.nota}</b></div><div><span>${esc(D.raros.nombre)}</span><b>${R.raros}</b></div></div>
     <div class="acciones">${toca ? repetir + ver : ver + repetir}</div><button class="enlace" id="borrar" type="button">${esc(pon(T.borrar, n))}</button></section>`;

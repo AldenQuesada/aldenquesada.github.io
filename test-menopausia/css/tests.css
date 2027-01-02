@@ -194,6 +194,8 @@ footer { margin-top: 26px; text-align: center; font-size: 14px; color: var(--gri
 @media (min-height: 720px) { .portada .cima { height: 33vh; } }
 @media (max-height: 590px) { .foto { display: none; } .hoja:not(.raro) .cuerpo { margin: auto 0; } }
 @media (max-height: 620px) { .arte { min-height: 76px; } .opcion { min-height: 43px; } .escala { gap: 5px; margin-top: 10px; } .avance { margin-bottom: 8px; } .cuerpo { padding-top: 11px; } .libro b { font-size: 52px; } .portada { gap: 11px; } .portada .cima { height: 108px; } .tests li { padding: 8px 0; } }
+/* Al volver, las notas y los dos botones caben sin deslizar: la rosa cede el espacio que falta. */
+.portada.vuelve .cima { height: min(33vh, max(80px, 100svh - 508px)); }
 @media (min-width: 700px) { body { background: var(--rosa-0); } #app { background: #fff; box-shadow: 0 0 60px rgba(161, 44, 49, .09); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .c-linea { stroke-dashoffset: 0; } .c-aqui { opacity: 1; } }
 @media print {

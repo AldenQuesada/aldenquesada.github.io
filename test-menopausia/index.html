@@ -2,26 +2,29 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Test de la Menopausia</title>
-<!-- Dirección corta del QR del libro "Venciendo la menopausia en 21 días". El test es el
-     mismo motor de /test-diabetes/, abierto con el modelo `menopausia` del banco: un solo
-     sistema, ninguna copia del código. Los parámetros de llegada (UTM, interno) siguen. -->
+<meta name="theme-color" content="#ffffff">
+<title>Tests de la menopausia · Dr. Quesada</title>
+<meta name="description" content="Conoce tu etapa, tu puntuación y la intensidad de tus síntomas con los dos tests del libro Venciendo la menopausia en 21 días.">
+<!-- Dirección del QR del libro «Venciendo la menopausia en 21 días»: la misma en todas las
+     ediciones, así que NUNCA se cambia. Los textos viven en dados/tests.json. -->
 <script>
+  // 23/12/2026 (Alden): los tests son solo para quien llega por el QR del libro (sin UTM o qrcode).
+  // Cualquier otro origen (ej.: post fijado de Facebook) va a la página de venta, con sus UTM.
   (function () {
     var p = new URLSearchParams(location.search);
-    p.set('q', 'menopausia');
-    // 23/12/2026 (Alden): el test queda solo para quien llega por el QR del libro (sin UTM o qrcode).
-    // Cualquier otro origen (ej.: post fijado de Facebook) va a la página de venta, con sus UTM.
-    var libro = !p.has('utm_source') || p.get('utm_medium') === 'qrcode';
-    if (!libro) { p.delete('q'); location.replace('https://aldenquesada.org/menopausia/?' + p.toString()); return; }
-    if (!p.has('utm_source')) p.set('utm_source', 'libro');
-    if (!p.has('utm_medium')) p.set('utm_medium', 'qrcode');
-    location.replace('/test-diabetes/?' + p.toString());
+    if (p.has('utm_source') && p.get('utm_medium') !== 'qrcode') location.replace('https://aldenquesada.org/menopausia/?' + p.toString());
   })();
 </script>
-<noscript><meta http-equiv="refresh" content="0; url=/test-diabetes/?q=menopausia&utm_source=libro&utm_medium=qrcode"></noscript>
+<link rel="preload" href="fontes/garamond-italica.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/rosa_abierta.webp" as="image">
+<link rel="stylesheet" href="css/tests.css">
 </head>
-<body></body>
+<body>
+<main id="app"></main>
+<noscript><p style="padding:24px">Activa JavaScript en tu navegador para hacer los tests, o complétalos en las páginas de tu libro.</p></noscript>
+<script src="/test-diabetes/config.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
 </html>

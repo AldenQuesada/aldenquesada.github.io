@@ -1,0 +1,193 @@
+{
+  "slug": "menopausia",
+  "marca": "Venciendo la menopausia en 21 días",
+  "aviso": "Test de orientación del libro Venciendo la menopausia en 21 días.",
+  "firma": "@aldenquesada.dr",
+
+  "portada": {
+    "titulo": "Conoce tu *etapa* y la *intensidad* de tus síntomas",
+    "tests": [
+      { "n": "1", "titulo": "Test de la menopausia", "texto": "Tu etapa y tus 13 señales" },
+      { "n": "2", "titulo": "Test de los síntomas raros", "texto": "13 síntomas de los que casi nadie te habla" }
+    ],
+    "nota": "Hazlos el día 1 y repítelos el día 21.",
+    "boton": "Comenzar los tests"
+  },
+
+  "regreso": {
+    "titulo": "Hola de nuevo, *%s*",
+    "texto": "Tu día 1 está guardado en este celular.",
+    "hoy": "Repite los tests el día 21 y compara.",
+    "antes": "Hoy es tu día %d. Repite los tests el día 21 y compara.",
+    "listo": "Ya llegó tu día 21. Repite los tests y compara.",
+    "boton_repetir": "Repetir los tests hoy",
+    "boton_dia21": "Hacer los tests del día 21",
+    "boton_ver": "Ver mi resultado",
+    "borrar": "No soy %s, comenzar de nuevo"
+  },
+
+  "nombre": {
+    "titulo": "Compárteme tu nombre por favor.",
+    "campo": "Tu nombre",
+    "boton": "Continuar"
+  },
+
+  "ultima_regla": {
+    "rotulo": "Tu etapa",
+    "titulo": "¿Cuándo fue tu *última menstruación*?",
+    "opciones": [
+      { "v": "reciente", "t": "Hace menos de dos meses" },
+      { "v": "meses", "t": "Hace más de dos meses, pero menos de doce" },
+      { "v": "doce", "t": "Hace doce meses o más" },
+      { "v": "sin_utero", "t": "Ya no tengo útero" },
+      { "v": "hormonas", "t": "Uso hormonas o un DIU hormonal" }
+    ]
+  },
+
+  "escala": [
+    { "t": "No, no me pasa", "t2": "No lo siento", "corto": "No" },
+    { "t": "Leve", "d": "casi no me molesta", "corto": "Leve" },
+    { "t": "Moderado", "d": "lo noto seguido", "corto": "Moderado" },
+    { "t": "Fuerte", "d": "me cambia el día", "corto": "Fuerte" },
+    { "t": "Muy fuerte", "d": "no me deja hacer mi vida normal", "corto": "Muy fuerte" }
+  ],
+
+  "senales": {
+    "nombre": "Test de la menopausia",
+    "sin_regla": ["m01", "m02"],
+    "lista": [
+      { "id": "m01", "foco": "50% 12%", "nombre": "Menstruación irregular", "pregunta": "¿Tu menstruación *se volvió irregular* en los últimos meses?", "apoyo": "Llega antes, se atrasa o se salta algún mes.", "libro": "Capítulo 2. Tés de refuerzo, según la molestia" },
+      { "id": "m02", "foco": "50% 16%", "nombre": "Menstruación con coágulos", "pregunta": "¿Has notado *coágulos* en tu menstruación?", "apoyo": "Aunque sea de vez en cuando, cuenta como sí." },
+      { "id": "m03", "foco": "50% 14%", "nombre": "Oleadas de calor", "pregunta": "¿Sientes ese *calor que sube* de repente por el pecho y la cara?", "apoyo": "Las oleadas de calor, como el sofoco en medio del trabajo.", "libro": "Capítulo 10. Situación 01: la oleada de calor (sofoco) en el momento" },
+      { "id": "m04", "foco": "50% 14%", "nombre": "Sudoración nocturna", "pregunta": "¿Te despiertas de madrugada *empapada en sudor*?", "apoyo": "Aunque sea solo algunas noches a la semana.", "libro": "Capítulo 10. Situación 02: sudoración nocturna que interrumpe el sueño" },
+      { "id": "m05", "foco": "50% 16%", "nombre": "Dificultad para dormir o insomnio", "pregunta": "¿Te cuesta dormir o te despiertas de madrugada y *ya no vuelves a dormir*?", "apoyo": "Esa noche larga mirando el techo.", "libro": "Capítulo 9. Cuando el sueño no llega: las herramientas" },
+      { "id": "m06", "foco": "50% 12%", "nombre": "Cambios de humor", "pregunta": "¿Tu paciencia anda *más corta* que antes?", "apoyo": "La irritación que estalla por poco, la tristeza o el humor que cambia sin motivo.", "libro": "Capítulo 10. Situación 04: irritabilidad y baja tolerancia" },
+      { "id": "m07", "foco": "50% 8%", "nombre": "Sequedad vaginal", "pregunta": "¿Has sentido *resequedad* en la zona íntima?", "apoyo": "Molestia, ardor o incomodidad. Aquí nadie te ve, responde con tranquilidad.", "libro": "Capítulo 10. Situación 07: sequedad íntima y dolor en las relaciones" },
+      { "id": "m08", "foco": "50% 42%", "nombre": "Disminución del deseo sexual", "pregunta": "¿Sientes que tu *deseo sexual* ya no es el mismo?", "apoyo": "Es más común de lo que imaginas en esta fase.", "libro": "Capítulo 8. Noche 2: Sacro" },
+      { "id": "m09", "foco": "50% 10%", "nombre": "Incontinencia urinaria", "pregunta": "¿Se te escapa *un poco de orina* al toser, reír o estornudar?", "apoyo": "O sientes ganas urgentes de ir al baño.", "libro": "Capítulo 10. Situación 08: incontinencia urinaria y urgencia" },
+      { "id": "m10", "foco": "50% 12%", "nombre": "Memoria débil", "pregunta": "¿Últimamente *se te olvidan* las cosas con más facilidad?", "apoyo": "Dónde dejaste las llaves, un nombre, lo que ibas a buscar.", "libro": "Capítulo 10. Situación 06: niebla mental" },
+      { "id": "m11", "foco": "50% 22%", "nombre": "Piel seca", "pregunta": "¿Notas tu piel *más seca* que antes?", "apoyo": "Aunque uses crema todos los días.", "libro": "Capítulo 10. Situación 14: piel seca y caída del cabello" },
+      { "id": "m12", "foco": "50% 24%", "nombre": "Caída del cabello", "pregunta": "¿Se te cae *más cabello* que antes?", "apoyo": "En la almohada, en el cepillo o en la ducha.", "libro": "Capítulo 10. Situación 14: piel seca y caída del cabello" },
+      { "id": "m13", "foco": "50% 10%", "nombre": "Aumento de peso corporal", "pregunta": "¿Has *subido de peso* en los últimos meses?", "apoyo": "Aunque comas igual que antes, sobre todo en la cintura.", "libro": "Capítulo 10. Situación 13: aumento del volumen abdominal" }
+    ],
+    "grupos": [
+      { "nombre": "Ciclo menstrual", "ids": ["m01", "m02"] },
+      { "nombre": "Calor y sueño", "ids": ["m03", "m04", "m05"] },
+      { "nombre": "Humor y memoria", "ids": ["m06", "m10"] },
+      { "nombre": "Zona íntima", "ids": ["m07", "m08", "m09"] },
+      { "nombre": "Piel, cabello y peso", "ids": ["m11", "m12", "m13"] }
+    ]
+  },
+
+  "puente": {
+    "rotulo": "Ya tienes la primera parte",
+    "titulo": "Ahora, los *síntomas raros*",
+    "texto": "Hay síntomas de los que casi nadie te habla. Marca cuánto te pesó cada uno en las últimas dos semanas.",
+    "boton": "Continuar"
+  },
+
+  "raros": {
+    "nombre": "Test de los síntomas raros",
+    "pregunta": "¿Cuánto te pesó en las últimas dos semanas?",
+    "lista": [
+      { "id": "r01", "nombre": "Ardor en la boca o la lengua, sin quemarte", "corto": "Ardor en la boca o la lengua" },
+      { "id": "r02", "nombre": "Sabor distinto o gusto metálico" },
+      { "id": "r03", "nombre": "«Insectos» que caminan por la piel" },
+      { "id": "r04", "nombre": "Zumbido o pitido en los oídos" },
+      { "id": "r05", "nombre": "Vértigo o pérdida del equilibrio" },
+      { "id": "r06", "nombre": "Ojos secos, con sensación de arena" },
+      { "id": "r07", "nombre": "Dolor de cabeza o migraña" },
+      { "id": "r08", "nombre": "Hombro dolorido o «congelado»", "libro": "Capítulo 10. Situación 12: dolores articulares" },
+      { "id": "r09", "nombre": "Corazón acelerado en reposo", "libro": "Capítulo 10. Situación 15: palpitaciones y salud cardiovascular" },
+      { "id": "r10", "nombre": "Cansancio que no se quita al dormir" },
+      { "id": "r11", "nombre": "Piernas inquietas al acostarte", "libro": "Capítulo 10. Situación 10: síndrome de piernas inquietas" },
+      { "id": "r12", "nombre": "Dolor o sensibilidad en los senos" },
+      { "id": "r13", "nombre": "Vello en la cara o acné nuevos" }
+    ]
+  },
+
+  "contacto": {
+    "rotulo": "Último paso",
+    "titulo": "¿Cuál es tu *WhatsApp*?",
+    "texto": "Tu resultado ya está listo. Deja tu número para que el equipo del Dr. Quesada pueda escribirte.",
+    "campo": "Tu WhatsApp",
+    "pais": "Código del país",
+    "boton": "Ver mi resultado",
+    "enviando": "Calculando…",
+    "privado": "Tus respuestas se guardan con tu nombre y tu número.",
+    "digitos_uno": "%s tiene %d dígitos.",
+    "digitos_dos": "%s tiene %d o %d dígitos."
+  },
+
+  "etapas": {
+    "regular": { "nombre": "Ciclos regulares", "t": 0.13, "texto": "Tu menstruación mantiene su ritmo. La perimenopausia comienza cuando los ciclos se vuelven irregulares, a menudo alrededor de los 40 años.", "con_senales": "Tus síntomas también pueden tener otra causa: coméntalos en tu próxima consulta." },
+    "peri_sofocos": { "nombre": "Perimenopausia", "t": 0.30, "texto": "Si aún presentas ciclos menstruales y experimentas sofocos, no es imaginación: es la firma clínica de la perimenopausia." },
+    "peri": { "nombre": "Perimenopausia", "t": 0.46, "texto": "Tus ciclos se volvieron irregulares. En esta etapa las hormonas caen, repuntan y vuelven a descender, y los síntomas suelen sentirse con mayor intensidad." },
+    "peri_tardia": { "nombre": "Perimenopausia, cerca de la menopausia", "t": 0.635, "texto": "Llevas más de dos meses sin menstruar. La menopausia se confirma tras doce meses consecutivos sin sangrado: anota la fecha de tu última menstruación.", "joven": true },
+    "post": { "nombre": "Posmenopausia", "t": 0.84, "texto": "Pasaste doce meses consecutivos sin sangrado, así que tu última menstruación fue tu menopausia. Ahora tus hormonas se estabilizan en un nivel basal más bajo.", "joven": true, "alerta": "**Cualquier sangrado desde ahora**, aunque sea pequeño, aunque sea una sola vez, pide una evaluación. No esperes a la próxima consulta." },
+    "sin_utero": { "nombre": "No se ve por la menstruación", "corto": "por confirmar en consulta", "texto": "Sin útero ya no hay menstruación que contar. Tus síntomas muestran cuánto te pesa esta fase, y la etapa se confirma en una consulta." },
+    "hormonas": { "nombre": "No se ve por la menstruación", "corto": "por confirmar en consulta", "texto": "Las hormonas y el DIU hormonal cambian tu sangrado. Tus síntomas muestran cuánto te pesa esta fase, y la etapa se confirma en una consulta." }
+  },
+  "etapa_joven": "Si tienes menos de 40 años, pide una evaluación: a esa edad la falta de menstruación puede tener otra causa.",
+  "curva": {
+    "titulo": "El estrógeno no baja en línea recta",
+    "aqui": "Tú estás aquí",
+    "ultima": "Última regla",
+    "fases": ["Ciclos regulares", "Perimenopausia", "Posmenopausia"]
+  },
+
+  "bandas": [
+    { "de": 0, "a": 3, "nombre": "Pocas señales", "titulo": "Pocas señales de la menopausia", "frase": "%s, tu cuerpo todavía da *pocas señales* de la menopausia.", "texto": "Es el mejor momento para cuidarte, antes de que los síntomas crezcan. Comienza por la rutina del Capítulo 1: el Té del Día, el caldo de la cena y el pediluvio preparan el cuerpo para atravesar esta fase con noches tranquilas.",
+      "segun": { "fuera": { "frase": "%s, hoy sientes *pocas señales* de la menopausia." } } },
+    { "de": 4, "a": 7, "nombre": "Transición", "titulo": "El cuerpo comenzó la transición", "frase": "%s, tu cuerpo ya *comenzó la transición*.", "texto": "Las hormonas comenzaron a oscilar, y cada síntoma que marcaste tiene su cuidado en el libro. Sigue la rutina completa del Capítulo 1 durante los 21 días y usa el Capítulo 10 para cada situación que aparezca.",
+      "segun": {
+        "fuera": { "titulo": "La menopausia ya se siente en tu cuerpo", "frase": "%s, la menopausia *ya se siente* en tu cuerpo.", "texto": "Cada síntoma que marcaste tiene su cuidado en el libro. Sigue la rutina completa del Capítulo 1 durante los 21 días y usa el Capítulo 10 para cada situación que aparezca." },
+        "regular": { "titulo": "Tu cuerpo ya da varias señales", "frase": "%s, tu cuerpo ya da *varias señales*.", "texto": "Cada síntoma que marcaste tiene su cuidado en el libro. Sigue la rutina completa del Capítulo 1 durante los 21 días y usa el Capítulo 10 para cada situación que aparezca." }
+      } },
+    { "de": 8, "a": 10, "nombre": "Señales fuertes", "titulo": "La menopausia ya está en tu día a día", "frase": "%s, la menopausia ya está en tu *día a día*.", "texto": "Varios sistemas del cuerpo ya sienten la oscilación de las hormonas al mismo tiempo. La rutina completa, con el Té del Día, los caldos, las vitaminas a la hora correcta, el pediluvio y los ejercicios, los cuida a todos juntos. Comienza hoy y rehaz el test el día 21.",
+      "segun": {
+        "fuera": { "texto": "Varios sistemas del cuerpo sienten el cambio de las hormonas al mismo tiempo. La rutina completa, con el Té del Día, los caldos, las vitaminas a la hora correcta, el pediluvio y los ejercicios, los cuida a todos juntos. Comienza hoy y rehaz el test el día 21." },
+        "regular": { "titulo": "Estas señales ya están en tu día a día", "frase": "%s, estas señales ya están en tu *día a día*.", "texto": "La rutina completa, con el Té del Día, los caldos, las vitaminas a la hora correcta, el pediluvio y los ejercicios, las cuida a todas juntas. Comienza hoy y rehaz el test el día 21." }
+      } },
+    { "de": 11, "a": 13, "nombre": "Señales intensas", "titulo": "La menopausia está pesando en tu vida", "frase": "%s, la menopausia está pesando en tu vida, y *eso tiene cuidado*.", "texto": "Casi todas las señales de esta fase están presentes, y es exactamente para eso que existe el método. Sigue la rutina completa del Capítulo 1 desde el primer día y usa el Capítulo 10 para cada situación. Rehaz el test el día 21 y compara.",
+      "segun": { "regular": { "titulo": "Estas señales están pesando en tu vida", "frase": "%s, estas señales están pesando en tu vida, y *eso tiene cuidado*.", "texto": "Sigue la rutina completa del Capítulo 1 desde el primer día y usa el Capítulo 10 para cada situación. Rehaz el test el día 21 y compara." } } }
+  ],
+
+  "resultado": {
+    "rotulo": "Tu resultado",
+    "etapa": "Tu etapa",
+    "puntuacion": "Tu puntuación",
+    "de13": "de 13 señales",
+    "intensidad": "La intensidad de tus señales",
+    "grupos": "Dónde pesan más",
+    "grupos_texto": "El grupo más alto muestra por dónde la fase pesa más en tu día, y es ahí donde vas a notar el cambio primero.",
+    "grupos_cero": "Hoy no marcaste ninguna de las 13 señales.",
+    "senales_de": "%d de %d señales",
+    "raros": "Tus síntomas raros",
+    "de52": "de 52",
+    "raros_texto": "Mira primero los 3 y los 4: son los síntomas que más te pesan hoy, aunque tu total sea bajo. Elige tus tres más fuertes y obsérvalos durante los 21 días.",
+    "raros_cero": "Hoy no sientes ninguno de los 13. Repite el test el día 21.",
+    "cuidado": "Tu cuidado en el libro",
+    "cuidado_texto": "Comienza por lo que más te pesa.",
+    "espera": "No esperes al día 21",
+    "espera_texto": "Si sientes dolor en el pecho, falta de aire o desmayo, llama al servicio de emergencias de tu país. Programa una consulta si encuentras un bulto en un seno o si el cansancio es nuevo, intenso y no tiene explicación.",
+    "guardado": "Tu día 1 quedó guardado",
+    "guardado_texto": "Está en este celular. El día 21 vuelve a apuntar la cámara al código del libro y compara.",
+    "anota": "Anótalo también en tu libro",
+    "comparar": "Del día 1 al día %d",
+    "comparar_intensidad": "Intensidad de las 13 señales",
+    "comparar_mejor": "%s, tus síntomas *pesan menos* que al comienzo.",
+    "comparar_igual": "%s, tus síntomas pesan *lo mismo* que al comienzo.",
+    "comparar_mas": "%s, tus síntomas pesan *más* que al comienzo.",
+    "comparar_mas_texto": "Muéstrale este resultado a tu médico.",
+    "cambios": "Lo que más cambió",
+    "respuestas": "Ver todas mis respuestas",
+    "pdf": "Guardar en PDF",
+    "whatsapp": "Enviarlo por WhatsApp",
+    "repetir": "Repetir los tests"
+  },
+
+  "error": { "titulo": "No pude cargar los tests", "texto": "Revisa la conexión y recarga la página en unos instantes." },
+  "volver": "Volver",
+  "de": "%d de %d"
+}

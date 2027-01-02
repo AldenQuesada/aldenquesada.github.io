@@ -55,6 +55,16 @@ visualmente uma coisa que não é verdade.
 
 
 
+## Os dois tests da menopausa (`test-menopausia/`)
+
+Página do QR do livro *Venciendo la menopausia en 21 días*. O endereço está impresso em todas as
+edições: **nunca muda de lugar**. Textos em `test-menopausia/dados/tests.json`; contas (etapa,
+pontuação, intensidade) em `js/calculo.js`. Exemplos de resultado que não enviam nada:
+`?ver=peri`, `?ver=post`, `?ver=regular`, `?ver=utero`, `?ver=comparar`. Visita de teste: `?interno=1`.
+
+As fotos antigas `img/m01…m13_*.webp` e `img/libro.webp` são do motor `/test-diabetes/?q=menopausia`
+e continuam em uso: não apagar.
+
 ## As imagens
 
 Três tipos, todos gerados por `ferramentas/arte.py` a partir das fotos:
